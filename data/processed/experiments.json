@@ -1,0 +1,47 @@
+[
+  {
+    "datetime": "2025-10-05T14:08:41",
+    "model": "xgb_cumulative.joblib",
+    "file": "cumulative.csv",
+    "n_rows": 9564,
+    "counts": {
+      "CONFIRMED": 2748,
+      "CANDIDATE": 1965,
+      "FALSE POSITIVE": 4851
+    },
+    "threshold": 0.4,
+    "topk": 50,
+    "has_metrics": true,
+    "report": "                precision    recall  f1-score   support\n\n     CONFIRMED     0.9993    1.0000    0.9996      2746\n     CANDIDATE     1.0000    0.9929    0.9965      1979\nFALSE POSITIVE     0.9975    1.0000    0.9988      4839\n\n      accuracy                         0.9985      9564\n     macro avg     0.9989    0.9976    0.9983      9564\n  weighted avg     0.9985    0.9985    0.9985      9564\n"
+  },
+  {
+    "datetime": "2025-10-05T14:38:35",
+    "model": "xgb_toi.joblib",
+    "file": "toi.csv",
+    "n_rows": 7703,
+    "counts": {
+      "CONFIRMED": 1259,
+      "CANDIDATE": 5160,
+      "FALSE POSITIVE": 1284
+    },
+    "threshold": 0.45,
+    "topk": 50,
+    "has_metrics": true,
+    "report": "                precision    recall  f1-score   support\n\n     CONFIRMED     0.9992    0.9929    0.9960      1267\n     CANDIDATE     0.9961    0.9998    0.9980      5141\nFALSE POSITIVE     1.0000    0.9915    0.9957      1295\n\n      accuracy                         0.9973      7703\n     macro avg     0.9984    0.9947    0.9966      7703\n  weighted avg     0.9973    0.9973    0.9973      7703\n"
+  },
+  {
+    "datetime": "2025-10-05T14:41:59",
+    "model": "xgb_k2pandc.joblib",
+    "file": "k2pandc.csv",
+    "n_rows": 4004,
+    "counts": {
+      "CONFIRMED": 2315,
+      "CANDIDATE": 1396,
+      "FALSE POSITIVE": 293
+    },
+    "threshold": 0.05,
+    "topk": 50,
+    "has_metrics": false,
+    "report": ""
+  }
+]

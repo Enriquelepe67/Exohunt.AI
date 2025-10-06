@@ -1,0 +1,9 @@
+# Virtual env & Python cache
+.venv/
+__pycache__/
+*.pyc
+
+# Data & artifacts pesados
+data/raw/*.csv
+models/*.joblib
+outputs/*.csv
